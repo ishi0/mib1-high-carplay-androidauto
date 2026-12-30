@@ -205,7 +205,8 @@ No. Once the unit is prepared, you use only our card. The M.I.B. card is not
 needed for CarPlay.
 
 **Can I use another dongle model?**
-Not yet. Only the CPC200-CCPA (USB id 1314:1520 / 1314:1521) is supported.
+Only the CPC200-CCPA and CPC200-CCPM (USB id 1314:1520 / 1314:1521) is supported.
+CPC200-CCPM is the wired only version
 
 **Is Android Auto working?**
 It is built in and tested on the computer, but nobody has tried it with a
