@@ -6,7 +6,7 @@
 </picture>
 
 **Wireless Apple CarPlay on Volkswagen / Škoda MIB1 High head units**
-(VW Discover Pro, Škoda Columbus), with a **Carlinkit CPC200-CCPA** dongle in
+(VW Discover Pro, Škoda Columbus), with a **Carlinkit CPC200-CCPA/CPC200-CCPM** dongle in
 the car's USB port. Android Auto is built too, but not yet tested with a phone.
 
 **🌐 Website and download: [gadzhovski.github.io/mib1-high-carplay-androidauto](https://gadzhovski.github.io/mib1-high-carplay-androidauto/)**
