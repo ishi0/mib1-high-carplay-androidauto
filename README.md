@@ -147,6 +147,7 @@ your unit is.
 
 | Software (train) | Screen software | Status |
 |---|---|---|
+| MHIG_EU_VW_K1150 (MU 0407) | NA | ✅ **driven in a car**. Check says POSSIBLY COMPATIBLE but has been tested. |
 | MHIG_EU_VW_S1054 (MU 0290) | H15.17.601 | ✅ **driven in a car**. Check says COMPATIBLE. |
 | MHIG_EU_VW_K1540 (MU 0388) | H15.17.1519 | 🟡 **checked, not yet driven**: every file the tool uses compared; Install and Remove proven on its files. Check says PROBABLY COMPATIBLE. |
 | Other VW / Škoda MIB1 High | | ❔ **not known yet**. The check says so and Install refuses. [Help us add it](#something-is-wrong--my-unit-is-not-supported). |
